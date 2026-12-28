@@ -58,6 +58,8 @@ Management needs a joined-up view of sales performance, sales-team execution, cu
 
 ## Dataset overview
 
+> **Data publication warning:** This public repository contains customer-level IDs and demographic attributes in the Excel workbook and embedded PBIX. The dataset provenance and public-release authorisation have not been independently confirmed. Keep the repository private, or remove/sanitise the raw workbook and PBIX, unless you have confirmed that the data is synthetic, already public, or explicitly authorised for public release.
+
 **Public-release check:** the source workbook and embedded PBIX model contain customer-level IDs, country, gender and age. They do not show emails or phone numbers, and a basic scan found no obvious credential patterns, but these demographic records should only be published if the dataset is synthetic, already public, or explicitly authorised for public release. If that cannot be confirmed, publish a sanitized/aggregated version and keep the raw workbook and PBIX private.
 
 The source workbook contains three worksheets:
