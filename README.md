@@ -2,6 +2,24 @@
 
 > A 2023 global e-commerce case study focused on sales target attainment, monthly revenue movement, country and channel mix, and customer purchase activity.
 
+## Table of contents
+
+- [Project overview](#project-overview)
+- [Business problem](#business-problem)
+- [Business questions](#business-questions)
+- [Dataset overview](#dataset-overview)
+- [Analytical approach](#analytical-approach)
+- [Dashboard walkthrough](#dashboard-walkthrough)
+- [Key findings and what they mean](#key-findings-and-what-they-mean)
+- [Connected business insights](#connected-business-insights)
+- [Business recommendations](#business-recommendations)
+- [KPI definitions](#kpi-definitions)
+- [Tools and technologies](#tools-and-technologies)
+- [Repository structure](#repository-structure)
+- [How to use the project](#how-to-use-the-project)
+- [Limitations and future improvements](#limitations-and-future-improvements)
+- [Author](#author)
+
 ## Project overview
 
 This project analyses 2,500 order records, 2,500 customer records and 92 individual sales targets for an e-commerce case study covering 14 countries. The project brief describes a mobile-accessories seller. An earlier saved presentation for this project described the data as simulated, while the latest presentation uploaded for this review does not state its provenance. Until that is confirmed, this repository describes it as a case study dataset rather than verified records from a named operating company.
