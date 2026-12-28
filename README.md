@@ -54,7 +54,7 @@ The source workbook contains three worksheets:
 **Geographic coverage:** 14 countries.  
 **Order grain:** one row per unique Order ID. This is an order-level file, not a product-line or SKU-level dataset.
 
-The business brief describes the company as a mobile-accessories seller, but the supplied tables do not contain product names, SKUs or product categories. Product-level sales, stock, margin and inventory analysis are therefore outside the scope of this dataset.
+The project brief describes the business as a mobile-accessories seller, but the supplied tables contain no product names, SKUs or product categories. This analysis therefore cannot support product-level sales, stock, margin or inventory conclusions.
 
 ### Data quality checks
 
@@ -125,7 +125,7 @@ The page compares customer counts, zero-order counts and zero-order percentages.
 | A large group of customer records had no order in 2023. | **1,047 of 2,500** customers had no matched order (**41.88%**). All **500 Category E** customer records had no order. | Category E is the clearest segment for a data-definition and first-purchase investigation. Confirm how Category E was assigned and whether those records represent acquired prospects, eligible customers or another population before proposing a campaign. |
 | Zero-order rates differ by gender. | Female: **501 / 1,257 = 39.86%**. Male: **546 / 1,243 = 43.93%**. | The observed zero-order share is lower among female records by about 4.1 percentage points. This is a descriptive difference, not evidence that gender caused purchase behaviour. |
 
-*Monetary amounts are shown as they appear in the supplied report. The source workbook does not contain an explicit currency-code field; the `$` symbol used in the presentation should be confirmed before describing the values as USD.*
+*Monetary amounts are shown as they appear in the supplied report. The source workbook has no currency-code field. Monetary values are therefore shown without asserting that they are USD or another specific currency.*
 
 ## Connected business insights
 
