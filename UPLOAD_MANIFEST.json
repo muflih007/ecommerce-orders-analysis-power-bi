@@ -1,0 +1,58 @@
+[
+  {
+    "path": "README.md",
+    "size_bytes": 20707
+  },
+  {
+    "path": "assets/dashboard/customer_categories_dormancy.webp",
+    "size_bytes": 50234
+  },
+  {
+    "path": "assets/dashboard/executive_overview.webp",
+    "size_bytes": 69482
+  },
+  {
+    "path": "assets/dashboard/global_sales_manager_drillthrough.webp",
+    "size_bytes": 55418
+  },
+  {
+    "path": "assets/dashboard/sales_targets_poc_performance.webp",
+    "size_bytes": 63828
+  },
+  {
+    "path": "assets/data_model/powerbi_relationship_model.webp",
+    "size_bytes": 23848
+  },
+  {
+    "path": "data/source/E_Commerce_Orders.xlsx",
+    "size_bytes": 211511
+  },
+  {
+    "path": "docs/DATA_DICTIONARY.md",
+    "size_bytes": 2707
+  },
+  {
+    "path": "docs/DAX_MEASURES.md",
+    "size_bytes": 2913
+  },
+  {
+    "path": "docs/DAX_Measures_Source.docx",
+    "size_bytes": 18344
+  },
+  {
+    "path": "docs/POWER_BI_MODEL_AND_DASHBOARD.md",
+    "size_bytes": 3809
+  },
+  {
+    "path": "docs/VALIDATION_AND_LIMITATIONS.md",
+    "size_bytes": 4570
+  },
+  {
+    "path": "powerbi/E_Commerce_Orders.pbix",
+    "size_bytes": 232713
+  },
+  {
+    "path": "presentation/E_Commerce_Orders_Stakeholder_Presentation.pptx",
+    "size_bytes": 1743164
+  }
+]
